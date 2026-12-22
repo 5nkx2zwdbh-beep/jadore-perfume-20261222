@@ -10,7 +10,8 @@ asks, with maceration and a patch-test note. Hand-written
 import os
 from pathlib import Path
 
-# Revised once by hand: alcohol split so oils dissolve in order.
+# Revised by hand: alcohol split so oils dissolve in order, and
+# the water goes in last so nothing clouds before its time.
 LINE = (
     "Golden Hour, 10 ml: in 7 g perfumer's alcohol stir base "
     "first — musk 6 drops, vanilla 4, cedar 3, blackberry 2. "
